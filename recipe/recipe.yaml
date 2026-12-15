@@ -1,5 +1,5 @@
 context:
-  version: "6.3.0"
+  version: "6.4.0"
 
 package:
   name: inject-markdown
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/inject-markdown/-/inject-markdown-${{ version }}.tgz
-  sha256: a5002eeb5b289d85f3a6fccafd6f3534eb642e540dc9728b4f3d53d4e0a935cd
+  sha256: 265537e174dda2d373d3f93690701b2389529de2237ea951f1c0c4a1dc365e69
 
 build:
   number: 0
